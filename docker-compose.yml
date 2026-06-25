@@ -1,0 +1,30 @@
+services:
+  gateway:
+    build:
+      context: ./gateway-service
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      - PROCESSOR_URL=http://processor:5000
+      - DATABASE_PATH=/app/data/docuflow.db
+      - STATIC_DIR=./static
+    volumes:
+      - docuflow-data:/app/data
+      - ./gateway-service/static:/app/static
+    depends_on:
+      - processor
+
+  processor:
+    build:
+      context: ./processor-service
+      dockerfile: Dockerfile
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      - HOST=0.0.0.0
+      - DEBUG=False
+
+volumes:
+  docuflow-data:
