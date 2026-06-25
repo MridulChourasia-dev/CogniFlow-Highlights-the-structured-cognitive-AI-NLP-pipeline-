@@ -1,6 +1,6 @@
 CogniFlow: AI-Powered Smart Document Processing Pipeline
 
-DocuFlow is an enterprise-grade document ingestion and processing platform. It demonstrates how to build and connect a high-performance **Go API Gateway & Web Server** with a **Python AI & Natural Language Processing (NLP) Service**.
+CogniFlow is an enterprise-grade document ingestion and processing platform. It demonstrates how to build and connect a high-performance **Go API Gateway & Web Server** with a **Python AI & Natural Language Processing (NLP) Service**.
 
 ## Architecture Overview
 
